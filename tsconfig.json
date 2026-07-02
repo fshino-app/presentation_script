@@ -1,0 +1,6 @@
+{
+  "name": "英語プレゼンテーション原稿作成支援アプリ",
+  "description": "トピックからのプレゼン構成・関連英語表現の自動生成や、英文原稿の左右並列比較・理由付き添削をサポートする英語プレゼン作成支援アプリです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

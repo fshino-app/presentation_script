@@ -1,2 +1,8 @@
-# presentation_script
-英語プレゼンテーションの原稿作成を支援するアプリです。
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
